@@ -4,6 +4,7 @@ The stable URLs `/mediashot/` and `/mediashot/privacy.html` always show the curr
 
 - `versions/1.0/` preserves the previously published pages dated November 22, 2026.
 - `versions/2.0/` preserves the December 2, 2026 update for the iOS app version 1.1 changes.
+- `versions/2.1/` corrects Android feature coverage and adds Google Play purchase information.
 - `versions/index.html` lists revisions and their changes.
 
 Each archive freezes both pages, CSS, JavaScript and the icon. Archive links use that revision’s own assets and corresponding pages. A notice links back to current documentation; archived pages are marked `noindex`. `version.json` records the source commit before snapshot creation and the SHA-256 hashes of the original source files, before archive banners and URL rewrites.

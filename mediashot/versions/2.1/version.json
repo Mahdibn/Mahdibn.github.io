@@ -1,0 +1,13 @@
+{
+  "version": "2.1",
+  "date": "2026-12-02",
+  "summary": "Corrects feature and Premium coverage to include Android alongside iPhone and iPad; adds Google Play billing and subscription management information.",
+  "source_commit_before_snapshot": "8688a514da0e500751ae918e6290e6250682f06d",
+  "source_sha256": {
+    "index.html": "c690aebf1978bfd8700c741698c9c27ee8943899e707ebe1c61c79ba34828095",
+    "privacy.html": "9f1c40c7489ed01f378dc06b183406b890f188e71d7e81e471b85a7421b2b490",
+    "style.css": "8ae7c9d76a9b6f303c057089321374eb0559599fd740f9d98618e30cd0f85d6b",
+    "site.js": "a40c59460c15d732e942f42ff97db6a1b28ed17e5dcee5c1876c9089e795c35d",
+    "icon.png": "ac9f81478d3efafcff566e090ec2ec8d6e07601a141a7e38a941cb81932c893c"
+  }
+}
