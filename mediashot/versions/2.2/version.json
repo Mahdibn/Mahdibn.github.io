@@ -1,0 +1,13 @@
+{
+  "version": "2.2",
+  "date": "2026-12-02",
+  "summary": "Lists the current app versions (iPhone and iPad 1.1, Android 1.0) on the home page and notes that on iPhone and iPad a feature unlocks anyway when no rewarded ad is available. No change to data practices.",
+  "source_commit_before_snapshot": "bb5b0e6a7b40f340e07dbeb20dc4796eb1cbd94f",
+  "source_sha256": {
+    "index.html": "5b67ccb7bd577c45300a1e7f743ce4e38e1d975e3bb71deb5048c1bd0633ef04",
+    "privacy.html": "669da660eeeab157f97e79a9e30bfb4559bdc23a745330066f74cdf25e122921",
+    "style.css": "8ae7c9d76a9b6f303c057089321374eb0559599fd740f9d98618e30cd0f85d6b",
+    "site.js": "a40c59460c15d732e942f42ff97db6a1b28ed17e5dcee5c1876c9089e795c35d",
+    "icon.png": "ac9f81478d3efafcff566e090ec2ec8d6e07601a141a7e38a941cb81932c893c"
+  }
+}
