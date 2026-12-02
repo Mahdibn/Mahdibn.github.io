@@ -26,13 +26,14 @@
     <img class="hero-icon" src="/mediashot/icon.png" alt="MediaShot app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How MediaShot handles your data.</p>
-    <span class="chip">Last updated: November 22, 2026</span>
+    <span class="chip">Policy version 2.0 · Effective December 2, 2026</span>
+    <p><a href="/mediashot/versions/">Previous versions and change history</a></p>
   </section>
 
   <ul class="features highlights" data-stagger>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🔒</span><strong>Files never leave your device</strong><span class="text">Every conversion and edit happens on your iPhone, iPad or Android device.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No account</strong><span class="text">You never sign up or log in.</span></li>
-    <li class="card reveal"><span class="emoji" aria-hidden="true">📣</span><strong>Free with ads</strong><span class="text">Ads come from Google AdMob, with your consent where the law requires it.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">📣</span><strong>Ads or Premium</strong><span class="text">Google AdMob supports the free app. On iPhone and iPad, an optional Premium subscription removes ads.</span></li>
   </ul>
 
   <ul class="toc reveal">
@@ -41,6 +42,7 @@
     <li><a href="#permissions">Permissions</a></li>
     <li><a href="#ads">Advertising</a></li>
     <li><a href="#tracking">Statistics &amp; crashes</a></li>
+    <li><a href="#purchases">Premium &amp; purchases</a></li>
     <li><a href="#rights">Your rights</a></li>
   </ul>
 
@@ -53,7 +55,7 @@
   <section class="doc-section reveal" id="summary">
     <span class="index">2</span>
     <h2>Summary</h2>
-    <p>MediaShot converts, compresses and edits videos, audio and images. You do not need an account. All processing happens on your device: the files you open, the text and music you add, and the results you create are never uploaded to us or anyone else. The app is free and shows ads provided by Google AdMob.</p>
+    <p>MediaShot converts, compresses and edits videos, audio and images. You do not need an account. All processing happens on your device: the files you open, the text and music you add, and the results you create are not uploaded by MediaShot for processing. If you choose to save or share a result, the destination you choose may upload it. The free app shows ads provided by Google AdMob. On iPhone and iPad, optional MediaShot Premium subscriptions remove ads and unlock premium features. Advertising, usage statistics, crash reporting and purchases involve the online services described below; local media processing does not upload your files.</p>
   </section>
 
   <section class="doc-section reveal" id="files">
@@ -79,7 +81,7 @@
   <section class="doc-section reveal" id="ads">
     <span class="index">5</span>
     <h2>Advertising (Google AdMob)</h2>
-    <p>MediaShot shows full-screen ads using Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Ads appear when you choose a file to open and when you save, share or start over with a result. To deliver ads, measure them and prevent fraud, Google may process:</p>
+    <p>MediaShot shows full-screen ads using Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Ads may appear after you choose media to open or add clips, when you convert, and when you save, share or start over with a result. On iPhone and iPad, ads wait for the media picker to close before appearing; importing can continue behind the ad. You can also choose to watch a rewarded ad to unlock premium features for the current file. An active MediaShot Premium subscription removes these ads. If an ad is unavailable, the app may offer Premium instead. To deliver ads, measure them and prevent fraud, Google may process:</p>
     <ul>
       <li>your IP address and approximate location derived from it,</li>
       <li>device information (model, operating system, language, app version),</li>
@@ -94,16 +96,24 @@
 
   <section class="doc-section reveal" id="tracking">
     <span class="index">6</span>
-    <h2>Usage statistics and crash reports (Android)</h2>
-    <p>The Android app uses Google Firebase Analytics and Firebase Crashlytics, services of Google Ireland Limited, to understand how the app is used and to fix crashes. Firebase may process:</p>
+    <h2>Usage statistics and crash reports</h2>
+    <p>The iPhone, iPad and Android apps integrate Google Firebase Analytics and Firebase Crashlytics, services of Google Ireland Limited, to understand app usage and diagnose crashes. Depending on the platform and enabled SDK collection settings, Firebase may collect usage and diagnostic data. A Premium subscription removes ads; it does not switch off Firebase diagnostics or usage collection. Firebase may process:</p>
     <ul>
       <li>a random app-instance identifier and the Firebase installation ID,</li>
       <li>device information (model, operating system, language, app version) and approximate location derived from your IP address,</li>
       <li>which screens and features are used and how long sessions last,</li>
       <li>for crashes: the crash trace and the state of the device at that moment (for example free memory).</li>
     </ul>
-    <p>Firebase never receives your files or anything you create in the app, and this data is not used for advertising: the app keeps Firebase's advertising signals turned off. Legal basis: our legitimate interest in a stable, working app (Art. 6(1)(f) GDPR). More information: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
-    <p>Apart from Google AdMob and Firebase, the app uses no other third-party services, and we do not sell your data. The open-source FFmpeg library the app uses to read and write more file formats runs entirely on your device and sends nothing anywhere.</p>
+    <p>MediaShot does not send your media files, text overlays or exported results to Firebase. The Android app keeps Firebase’s advertising signals turned off. This statement does not extend to the iOS SDK configuration. Legal basis: our legitimate interest in a stable, working app (Art. 6(1)(f) GDPR). More information: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+    <p>We do not sell your data. The app uses Google AdMob and Firebase, and Apple handles Premium purchases on iPhone and iPad as described below. The open-source FFmpeg library the app uses to read and write more file formats runs entirely on your device and sends nothing anywhere.</p>
+  </section>
+
+  <section class="doc-section version-entry reveal" id="purchases">
+    <h2>Premium subscriptions and purchases (iPhone and iPad)</h2>
+    <p>MediaShot Premium is offered as monthly and yearly auto-renewable subscriptions through Apple’s App Store. Apple handles billing and payment details. MediaShot does not receive your payment card details.</p>
+    <p>The app uses Apple’s StoreKit framework to check signed purchase and subscription information, including the product, transaction verification, expiry and revocation status. This lets the app enable Premium, restore purchases and respond to renewals or refunds. The app checks entitlement information on your device; it does not send receipts or transaction information to a MediaShot account server.</p>
+    <p>An active subscription removes ads and unlocks premium features. Restoring purchases contacts Apple. You can manage or cancel subscriptions in your Apple Account settings. Prices, billing periods and renewal terms are displayed before purchase.</p>
+    <p>We process subscription entitlement information to provide the Premium features you purchase (Art. 6(1)(b) GDPR). Apple processes App Store and payment information under its own <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>. The <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard License Agreement</a> applies.</p>
   </section>
 
   <section class="doc-section reveal" id="children">
@@ -121,12 +131,12 @@
   <section class="doc-section reveal" id="changes">
     <span class="index">9</span>
     <h2>Changes</h2>
-    <p>We may update this policy when the app changes. The current version is always available on this page.</p>
+    <p>We update this policy when the app or its data practices change. Version 2.0 adds Premium subscriptions and StoreKit purchase handling, rewarded ads and current ad placements, and Firebase disclosures for iPhone and iPad. It also clarifies that saving or sharing to an online destination is your choice. The current policy remains at this URL. <a href="/mediashot/versions/">Version history</a> preserves dated copies of this policy and the home page, including version 1.0 from November 22, 2026. Documentation version numbers are independent of app versions.</p>
   </section>
 </main>
 
 <footer>
-  <div class="footer-links"><a href="/mediashot/">Home</a><a href="mailto:mehsalbah@gmail.com">Contact</a></div>
+  <div class="footer-links"><a href="/mediashot/">Home</a><a href="mailto:mehsalbah@gmail.com">Contact</a><a href="/mediashot/versions/">Version history</a></div>
   © 2026 Mehdi Bahreini Nejad
 </footer>
 

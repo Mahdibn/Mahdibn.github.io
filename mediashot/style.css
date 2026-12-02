@@ -502,3 +502,10 @@ main.leaving-right { animation: slide-out-right 0.35s var(--ease-out) forwards; 
   .doc-section { padding: 70px 18px 16px; }
   .doc-section .index { top: 20px; left: 18px; }
 }
+
+/* Version notes and archive history share the existing document cards. */
+.version-entry { padding: 24px; }
+.footer-links { flex-wrap: wrap; }
+@media (max-width: 520px) {
+  .version-entry { padding: 20px 18px; }
+}

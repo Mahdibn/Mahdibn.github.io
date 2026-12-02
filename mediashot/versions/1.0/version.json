@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "date": "2026-11-22",
+  "summary": "Previously published pages: conversion and editing features, AdMob advertising, and Firebase disclosures for Android.",
+  "source_commit_before_snapshot": "8f77296e031b89890a3851e2eb97eafd6c345f66",
+  "source_sha256": {
+    "index.html": "7ac8ec754de5a5713ffb2c4a4d4c86428f0ba4c68c79d301dbdd335b06d943f4",
+    "privacy.html": "637c10c368773f3d0b35367d863683671f4702dcd122a1b08b48c02ce173bbd4",
+    "style.css": "232a08e259f904359e681648d8b93fcb0dd111470e39a39270e381277ca307f3",
+    "site.js": "a40c59460c15d732e942f42ff97db6a1b28ed17e5dcee5c1876c9089e795c35d",
+    "icon.png": "ac9f81478d3efafcff566e090ec2ec8d6e07601a141a7e38a941cb81932c893c"
+  }
+}
