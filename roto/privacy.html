@@ -26,11 +26,11 @@
     <img class="hero-icon" src="/roto/icon.png" alt="Roto app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How Roto handles your data.</p>
-    <span class="chip">Policy version 1.1 · Effective December 3, 2026</span>
+    <span class="chip">Policy version 1.2 · Effective December 5, 2026</span>
   </section>
 
   <ul class="features highlights" data-stagger>
-    <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No sign-up</strong><span class="text">Roto creates an anonymous account automatically. We don’t ask for your name or email.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No sign-up needed</strong><span class="text">Roto starts with an anonymous guest account. Signing in with Apple or Google is optional.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🇪🇺</span><strong>Stored in the EU</strong><span class="text">Your credits, prompts, photos and videos are stored on Google Cloud servers in Europe.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🚫</span><strong>No ads, no tracking</strong><span class="text">Roto shows no ads and contains no analytics or tracking SDKs.</span></li>
   </ul>
@@ -55,7 +55,7 @@
   <section class="doc-section reveal" id="summary">
     <span class="index">2</span>
     <h2>Summary</h2>
-    <p>Roto turns a text prompt or a photo into a short video using AI. To do that, your prompt (and, for photo videos, your photo) is sent to our server and on to an AI provider, and the finished video is stored for you. Roto does not need your name or email, shows no ads and does not track you across apps or websites. Roto is available on iPhone, iPad and Android. Purchases go through Apple’s App Store or Google Play; we never see your payment details.</p>
+    <p>Roto turns a text prompt or a photo into a short video using AI. To do that, your prompt (and, for photo videos, your photo) is sent to our server and on to an AI provider, and the finished video is stored for you. Roto does not need your name or email (you can choose to sign in with Apple or Google), shows no ads and does not track you across apps or websites. Roto is available on iPhone, iPad and Android. Purchases go through Apple’s App Store or Google Play; we never see your payment details.</p>
   </section>
 
   <section class="doc-section reveal" id="account">
@@ -63,7 +63,9 @@
     <h2>Your account</h2>
     <p>When you first open Roto, the app signs you in anonymously with Firebase Authentication, a service of Google Ireland Limited. This creates a random user ID; it is not linked to your name, email, Apple Account or Google Account. We use it to keep your credits, plan and videos together and to stop credits being used twice.</p>
     <p>Linked to that ID we store: your credit balance and the history of credit changes, your plan, and a random purchase token the app attaches to purchases so we can match renewals and refunds to your account.</p>
-    <p>Because the account is anonymous, deleting the app or changing devices means Roto can’t recognise you again. Active subscriptions can be restored with <em>Restore purchases</em> on the same platform (App Store or Google Play); videos stored for the old account are not moved.</p>
+    <p><strong>Optional sign-in.</strong> In Profile you can sign in with Apple or Google to keep your account when you change or reset your phone. Your guest account is then linked to that login, and Firebase Authentication stores the email address Apple or Google shares with us (with Sign in with Apple you can choose to hide it behind an Apple relay address) and the provider’s user ID. We use them only to sign you in. Legal basis: providing the service you asked for (Art. 6(1)(b) GDPR). Sign out keeps the account; signing in again brings it back.</p>
+    <p>If you stay a guest, deleting the app or changing devices means Roto can’t recognise you again. Active subscriptions can be restored with <em>Restore purchases</em> on the same platform (App Store or Google Play); videos stored for the old account are not moved.</p>
+    <p><strong>Free trial check.</strong> The free credits are given once per iPhone or iPad. To check this, the app sends a one-time token from Apple’s DeviceCheck service to our server, which asks Apple whether this device has had the trial and then marks it. Apple keeps only that mark for our developer account; neither we nor Apple learn who you are from it, and we don’t store the token. Legal basis: our legitimate interest in preventing abuse of free credits (Art. 6(1)(f) GDPR).</p>
   </section>
 
   <section class="doc-section reveal" id="content">
@@ -116,7 +118,7 @@
   <section class="doc-section reveal" id="retention">
     <span class="index">9</span>
     <h2>How long we keep data</h2>
-    <p>Videos, the photos used to make them and their prompts stay until you delete the video in your Library, which removes all three. Credit and purchase records are kept as long as your account exists and as required for tax and accounting. To have your whole account deleted, email us; because accounts are anonymous, please include a description of a video you made or the approximate purchase date so we can find it.</p>
+    <p>Videos, the photos used to make them and their prompts stay until you delete the video in your Library, which removes all three. Credit and purchase records are kept as long as your account exists and as required for tax and accounting. To delete your whole account, use <em>Delete my data</em> in the app’s Profile tab, or email us. If you signed in with Apple, deleting also revokes Roto’s access to your Apple login. The DeviceCheck trial mark is not deleted, so a deleted account doesn’t bring back the free credits.</p>
   </section>
 
   <section class="doc-section reveal" id="children">
