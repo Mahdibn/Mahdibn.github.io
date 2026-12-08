@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Roto: AI Video Generator</title>
+<meta name="description" content="How the Roto AI video app for iPhone, iPad and Android handles your data.">
+<link rel="icon" href="/roto/icon.png">
+<link rel="stylesheet" href="/roto/style.css">
+<script src="/roto/site.js" defer></script>
+</head>
+<body>
+
+<div class="backdrop" aria-hidden="true">
+  <div class="blob one"></div>
+  <div class="blob two"></div>
+  <div class="blob three"></div>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="/roto/"><img src="/roto/icon.png" alt="">Roto</a>
+</header>
+
+<main>
+  <section class="doc-hero">
+    <img class="hero-icon" src="/roto/icon.png" alt="Roto app icon">
+    <h1>Privacy Policy</h1>
+    <p class="tagline">How Roto handles your data.</p>
+    <span class="chip">Policy version 1.2 · Effective December 5, 2026</span>
+  </section>
+
+  <ul class="features highlights" data-stagger>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No sign-up needed</strong><span class="text">Roto starts with an anonymous guest account. Signing in with Apple or Google is optional.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">🇪🇺</span><strong>Stored in the EU</strong><span class="text">Your credits, prompts, photos and videos are stored on Google Cloud servers in Europe.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">🚫</span><strong>No ads, no tracking</strong><span class="text">Roto shows no ads and contains no analytics or tracking SDKs.</span></li>
+  </ul>
+
+  <ul class="toc reveal">
+    <li><a href="#responsible">Who is responsible</a></li>
+    <li><a href="#account">Your account</a></li>
+    <li><a href="#content">Prompts, photos &amp; videos</a></li>
+    <li><a href="#ai">AI processing</a></li>
+    <li><a href="#permissions">Permissions</a></li>
+    <li><a href="#purchases">Purchases</a></li>
+    <li><a href="#retention">How long we keep data</a></li>
+    <li><a href="#rights">Your rights</a></li>
+  </ul>
+
+  <section class="doc-section reveal" id="responsible">
+    <span class="index">1</span>
+    <h2>Who is responsible</h2>
+    <p>Mehdi Bahreini Nejad<br>Email: <a href="mailto:mehsalbah@gmail.com">mehsalbah@gmail.com</a></p>
+  </section>
+
+  <section class="doc-section reveal" id="summary">
+    <span class="index">2</span>
+    <h2>Summary</h2>
+    <p>Roto turns a text prompt or a photo into a short video using AI. To do that, your prompt (and, for photo videos, your photo) is sent to our server and on to an AI provider, and the finished video is stored for you. Roto does not need your name or email (you can choose to sign in with Apple or Google), shows no ads and does not track you across apps or websites. Roto is available on iPhone, iPad and Android. Purchases go through Apple’s App Store or Google Play; we never see your payment details.</p>
+  </section>
+
+  <section class="doc-section reveal" id="account">
+    <span class="index">3</span>
+    <h2>Your account</h2>
+    <p>When you first open Roto, the app signs you in anonymously with Firebase Authentication, a service of Google Ireland Limited. This creates a random user ID; it is not linked to your name, email, Apple Account or Google Account. We use it to keep your credits, plan and videos together and to stop credits being used twice.</p>
+    <p>Linked to that ID we store: your credit balance and the history of credit changes, your plan, and a random purchase token the app attaches to purchases so we can match renewals and refunds to your account.</p>
+    <p><strong>Optional sign-in.</strong> In Profile you can sign in with Apple or Google to keep your account when you change or reset your phone. Your guest account is then linked to that login, and Firebase Authentication stores the email address Apple or Google shares with us (with Sign in with Apple you can choose to hide it behind an Apple relay address) and the provider’s user ID. We use them only to sign you in. Legal basis: providing the service you asked for (Art. 6(1)(b) GDPR). Sign out keeps the account; signing in again brings it back.</p>
+    <p>If you stay a guest, deleting the app or changing devices means Roto can’t recognise you again. Active subscriptions can be restored with <em>Restore purchases</em> on the same platform (App Store or Google Play); videos stored for the old account are not moved.</p>
+    <p><strong>Free trial check.</strong> The free credits are given once per iPhone or iPad. To check this, the app sends a one-time token from Apple’s DeviceCheck service to our server, which asks Apple whether this device has had the trial and then marks it. Apple keeps only that mark for our developer account; neither we nor Apple learn who you are from it, and we don’t store the token. Legal basis: our legitimate interest in preventing abuse of free credits (Art. 6(1)(f) GDPR).</p>
+  </section>
+
+  <section class="doc-section reveal" id="content">
+    <span class="index">4</span>
+    <h2>Prompts, photos and videos</h2>
+    <ul>
+      <li><strong>Prompts:</strong> the text you write, with the options you choose (model, length, aspect ratio), is stored with each video so you can see it in your Library and reuse it.</li>
+      <li><strong>Photos:</strong> for photo-to-video, the app resizes the photo you pick and uploads it to our storage. It is only used to make that video.</li>
+      <li><strong>Videos:</strong> finished videos are stored so you can watch, save and share them from your Library.</li>
+    </ul>
+    <p>This data is stored with Google Cloud Firestore and Cloud Storage for Firebase (Google Ireland Limited) in data centres in the European Union. Only your own app can read it. Legal basis: providing the service you request (Art. 6(1)(b) GDPR).</p>
+    <p>Please only upload photos you have the right to use, and don’t upload photos of other people without their permission.</p>
+  </section>
+
+  <section class="doc-section reveal" id="ai">
+    <span class="index">5</span>
+    <h2>AI processing (fal.ai)</h2>
+    <p>Videos are generated by <a href="https://fal.ai">fal.ai</a> (Features &amp; Labels, Inc., USA), which runs the video models: Google Veo for <em>Fast</em> and Kling for <em>Pro</em>. Our server sends fal.ai your prompt, your chosen options and, for photo videos, a private, temporary link to your photo. The link stops working as soon as the job is finished. fal.ai returns the video, which we copy into our own storage.</p>
+    <p>fal.ai processes this data in the USA to provide the service, and its models may apply automatic safety checks to prompts and images. We do not send fal.ai your user ID or any other information about you. Legal basis: providing the service you request (Art. 6(1)(b) GDPR); the transfer to the USA is necessary to provide that service (Art. 49(1)(b) GDPR). More information: <a href="https://fal.ai/privacy">fal.ai Privacy Policy</a>.</p>
+    <p>We do not use your prompts, photos or videos to train AI models.</p>
+  </section>
+
+  <section class="doc-section reveal" id="permissions">
+    <span class="index">6</span>
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Photos (picking):</strong> on iPhone, iPad and Android, Roto uses the system photo picker, so it only receives the photo you select. It cannot see the rest of your library.</li>
+      <li><strong>Saving videos (iPhone and iPad):</strong> when you tap <em>Save</em>, iOS asks for permission to add videos to your library. Roto can only add, not read.</li>
+      <li><strong>Saving videos (Android):</strong> videos are saved to your device’s Movies folder. Current Android versions need no permission for this; older versions may ask for storage access.</li>
+      <li><strong>Internet:</strong> needed to create videos, sync your library and make purchases.</li>
+    </ul>
+    <p>You can change permissions at any time in <em>iOS Settings → Roto</em>, or in Android Settings → Apps → Roto.</p>
+  </section>
+
+  <section class="doc-section reveal" id="purchases">
+    <span class="index">7</span>
+    <h2>Subscriptions and credit purchases</h2>
+    <p>Roto offers monthly and yearly auto-renewable subscriptions and one-time credit packs through Apple’s App Store on iPhone and iPad and through Google Play on Android. The store handles billing and payment; we never receive your payment card details.</p>
+    <p>After a purchase, the app sends the store’s purchase confirmation to our server: on iPhone and iPad, Apple’s signed transaction; on Android, the Google Play purchase token. Our server checks it with Apple or Google and adds your plan or credits. The stores also notify our server about renewals, expiry and refunds. For this we store the product, transaction or order IDs, purchase and expiry dates and whether a purchase was refunded. Legal basis: providing what you bought (Art. 6(1)(b) GDPR).</p>
+    <p>On iPhone and iPad, subscriptions are managed and cancelled in your Apple Account settings. Apple processes App Store and payment information under its own <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>, and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard License Agreement</a> applies.</p>
+    <p>On Android, manage or cancel a subscription in Google Play under <em>Payments &amp; subscriptions → Subscriptions</em>. Google processes billing information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see <a href="https://support.google.com/googleplay/answer/7018481">Google Play subscription help</a>.</p>
+  </section>
+
+  <section class="doc-section reveal" id="other">
+    <span class="index">8</span>
+    <h2>Other services</h2>
+    <p>Our server runs on Google Cloud Functions for Firebase in the EU (Belgium). Like any web service, Google processes technical data such as IP addresses and request logs to run and secure it. Roto contains no advertising, analytics, crash-reporting or tracking SDKs, and we do not sell your data. More information: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+  </section>
+
+  <section class="doc-section reveal" id="retention">
+    <span class="index">9</span>
+    <h2>How long we keep data</h2>
+    <p>Videos, the photos used to make them and their prompts stay until you delete the video in your Library, which removes all three. Credit and purchase records are kept as long as your account exists and as required for tax and accounting. To delete your whole account, use <em>Delete my data</em> in the app’s Profile tab, or email us. If you signed in with Apple, deleting also revokes Roto’s access to your Apple login. The DeviceCheck trial mark is not deleted, so a deleted account doesn’t bring back the free credits.</p>
+  </section>
+
+  <section class="doc-section reveal" id="children">
+    <span class="index">10</span>
+    <h2>Children</h2>
+    <p>The app is not directed at children under 16.</p>
+  </section>
+
+  <section class="doc-section reveal" id="rights">
+    <span class="index">11</span>
+    <h2>Your rights</h2>
+    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time with effect for the future. Contact us at <a href="mailto:mehsalbah@gmail.com">mehsalbah@gmail.com</a>. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+  </section>
+
+  <section class="doc-section reveal" id="changes">
+    <span class="index">12</span>
+    <h2>Changes</h2>
+    <p>We update this policy when the app or its data practices change. The current policy is always at this URL. Version 1.1 adds the Android app and Google Play purchases. Version 1.0 was the first version, for iPhone and iPad.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-links"><a href="/roto/">Home</a><a href="mailto:mehsalbah@gmail.com">Contact</a></div>
+  © 2026 Mehdi Bahreini Nejad
+</footer>
+
+</body>
+</html>
