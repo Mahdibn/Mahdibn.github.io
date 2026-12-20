@@ -26,11 +26,11 @@
     <img class="hero-icon" src="icon.png" alt="Callino app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How Callino handles your data on iPhone and Android.</p>
-    <span class="chip">Last updated: December 11, 2026</span>
+    <span class="chip">Last updated: December 18, 2026</span>
   </section>
 
   <ul class="features highlights" data-stagger>
-    <li class="card reveal"><span class="emoji" aria-hidden="true">🎙️</span><strong>No recording</strong><span class="text">Calls are never recorded or listened to.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">🎙️</span><strong>Calls aren't recorded</strong><span class="text">Only voicemail messages and a greeting you record yourself are, and you can delete them anytime.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🚫</span><strong>No ads, no tracking</strong><span class="text">No advertising and no analytics.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🗑️</span><strong>Delete anytime</strong><span class="text">Delete your account in the app, and your data goes with it.</span></li>
   </ul>
@@ -53,7 +53,7 @@
   <section class="doc-section reveal" id="summary">
     <span class="index">2</span>
     <h2>Summary</h2>
-    <p>Callino gives you a second phone number for calls on iPhone and Android. To do that, we need an account, your Callino number, and information about the calls you make and receive. We use this data only to provide the service, bill your plan and prevent abuse. We do not show ads, use analytics or sell your data. Calls are not recorded.</p>
+    <p>Callino gives you a second phone number for calls on iPhone and Android. To do that, we need an account, your Callino number, and information about the calls you make and receive. We use this data only to provide the service, bill your plan and prevent abuse. We do not show ads, use analytics or sell your data. Your conversations are not recorded. If you use voicemail, the messages callers leave you are.</p>
   </section>
 
   <section class="doc-section reveal" id="data">
@@ -67,15 +67,18 @@
     <ul>
       <li><strong>Call details:</strong> the other party's phone number, direction (incoming or outgoing), start time, duration and how the call ended. We show these to you as your call history and use them to count your plan's minutes.</li>
       <li><strong>Call audio:</strong> carried in real time between you and the other party through our telephony provider. It is not recorded or stored by us.</li>
+      <li><strong>Voicemail:</strong> if voicemail is on and you don't answer, callers hear a greeting and can then leave a recorded message. The standard greeting says that the message will be recorded; if you record your own, please say so too. We store the recording, its transcript (made automatically by our telephony provider), the caller's number, the time, the length and whether you have listened to it. Only you can open your messages in the app. You can turn voicemail off in <em>Settings</em>.</li>
+      <li><strong>Your voicemail greeting (optional):</strong> if you record your own, we store it and play it to your callers. Switching back to the standard greeting deletes it.</li>
+      <li><strong>Call settings:</strong> Do Not Disturb, your quiet hours with your time zone, and the language of the standard greeting, so our server knows whether a call may ring.</li>
       <li><strong>Abuse prevention:</strong> when you place a call, our server checks that the caller ID is your own Callino number, that the destination is allowed and that you have minutes left. Calls to premium-rate numbers are blocked.</li>
       <li><strong>Blocked and favorite numbers:</strong> phone numbers you block or star in the app, with the time you added them. Our server checks incoming calls against your blocked numbers so it can turn them away.</li>
     </ul>
     <h3>Device</h3>
     <ul>
       <li><strong>Microphone:</strong> used only during a call, so the other party can hear you. The app asks for permission first.</li>
-      <li><strong>Push token:</strong> a device token from Apple (iPhone) or Google (Android) so incoming calls can ring your phone when the app is closed.</li>
+      <li><strong>Push token:</strong> a device token from Apple (iPhone) or Google (Android) so incoming calls can ring your phone when the app is closed, and so we can tell you about a new voicemail.</li>
       <li><strong>Contacts (optional):</strong> if you allow it, the app reads your contacts on your device to show names instead of numbers. Contacts are never sent to us or anyone else. Picking a number from Contacts on the keypad needs no permission and shares only the number you pick with the app.</li>
-      <li><strong>Notifications (optional):</strong> the app shows missed-call and low-minute notifications it creates on your device.</li>
+      <li><strong>Notifications (optional):</strong> the app shows missed-call and low-minute notifications it creates on your device. New-voicemail notifications are sent by our server through Google Firebase and Apple, and contain the caller's number but not the message.</li>
     </ul>
     <p>Callino does not access your photos or location.</p>
     <h3>Legal bases</h3>
@@ -87,8 +90,8 @@
     <h2>Service providers</h2>
     <p>We use these providers to run Callino. They process data on our behalf and only for this purpose:</p>
     <ul>
-      <li><strong>Google Firebase</strong> (Google Ireland Limited / Google LLC): sign-in, database for your account and call history, and our server functions, which run in Frankfurt, Germany. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
-      <li><strong>Telnyx</strong> (Telnyx LLC, USA): phone numbers, call routing and call audio transport. <a href="https://telnyx.com/privacy-policy">Telnyx privacy policy</a>.</li>
+      <li><strong>Google Firebase</strong> (Google Ireland Limited / Google LLC): sign-in, database for your account and call history, storage for voicemail recordings, voicemail notifications, and our server functions, which run in Frankfurt, Germany. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+      <li><strong>Telnyx</strong> (Telnyx LLC, USA): phone numbers, call routing, call audio transport, and recording and transcribing voicemail. We delete Telnyx's copy of a message once ours is complete. <a href="https://telnyx.com/privacy-policy">Telnyx privacy policy</a>.</li>
       <li><strong>Apple</strong> and <strong>Google</strong>: Sign in with Apple, Google Sign-In, push notifications, and app store payments.</li>
     </ul>
     <p>Some of these providers are based in the USA. Transfers are covered by the EU-U.S. Data Privacy Framework where the provider is certified, and otherwise by the EU Standard Contractual Clauses. Phone calls by nature involve the network of the person you call.</p>
@@ -112,12 +115,13 @@
     <h2>How long we keep it</h2>
     <ul>
       <li><strong>Account and call history:</strong> until you delete your account.</li>
+      <li><strong>Voicemail:</strong> recordings and transcripts are deleted after 90 days, or earlier when you delete the message or your account. Your own greeting is kept until you replace it, switch back to the standard one or delete your account.</li>
       <li><strong>Your number:</strong> may be released once your subscription ends, and is released immediately when you delete your account. A released number may later be given to someone else.</li>
       <li><strong>Server logs</strong> (for errors and fraud prevention): kept for up to 30 days.</li>
       <li><strong>Purchase records:</strong> after account deletion we keep only an anonymous record of minute top-ups, so the same purchase can't be credited twice.</li>
       <li>Our telephony provider may keep call records for longer where telecommunications or tax law requires it.</li>
     </ul>
-    <p>To delete your account, open <em>Settings → Delete Account</em> in the app. This releases your number and deletes your account, profile and call history right away. If you can't access the app, email us and we will do it for you.</p>
+    <p>To delete your account, open <em>Settings → Delete Account</em> in the app. This releases your number and deletes your account, profile, call history and voicemail right away. If you can't access the app, email us and we will do it for you.</p>
   </section>
 
   <section class="doc-section reveal" id="children">
