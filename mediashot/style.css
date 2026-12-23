@@ -349,7 +349,7 @@ h2 {
 .button:hover { text-decoration: none; transform: translateY(-2px) scale(1.04); }
 .store-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
 .button.store { display: inline-flex; flex-direction: column; align-items: center; min-width: 230px; padding: 10px 22px; line-height: 1.25; white-space: nowrap; }
-.button.store .sub { font-weight: 500; opacity: 0.85; font-size: 0.82em; }
+.button.store .sub { display: block; font-weight: 500; opacity: 0.85; font-size: 0.82em; }
 .button.secondary {
   color: var(--accent);
   background: var(--card);
