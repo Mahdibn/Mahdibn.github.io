@@ -176,7 +176,6 @@ h2 { font-size: 1.6em; letter-spacing: -0.01em; margin: 56px 0 18px; text-align:
 .store svg { width: 26px; height: 26px; flex: none; }
 .store span { display: flex; flex-direction: column; text-align: left; font-size: 1.15em; font-weight: 600; line-height: 1.1; }
 .store small { font-size: 0.6em; font-weight: 500; letter-spacing: 0.02em; }
-.download { text-align: center; margin-top: 48px; }
 
 .note { max-width: 44em; margin: 48px auto 0; font-size: 0.88em; color: var(--muted); text-align: center; }
 footer { text-align: center; font-size: 0.88em; color: var(--muted); padding: 32px 24px 48px; }
