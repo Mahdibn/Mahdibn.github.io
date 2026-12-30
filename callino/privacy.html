@@ -26,7 +26,7 @@
     <img class="hero-icon" src="icon.png" alt="Callino app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How Callino handles your data on iPhone and Android.</p>
-    <span class="chip">Last updated: December 28, 2026</span>
+    <span class="chip">Last updated: December 30, 2026</span>
   </section>
 
   <ul class="features highlights" data-stagger>
@@ -81,7 +81,13 @@
       <li><strong>Notifications (optional):</strong> the app shows missed-call and low-minute notifications it creates on your device. New-voicemail notifications are sent by our server through Google Firebase and Apple, and contain the caller's number but not the message.</li>
       <li><strong>Plan reminders (optional):</strong> our server can remind you, for example when your plan is about to end or you haven't picked a number yet. For this we store whether your plan renews and which reminders you already got. You can turn them off in <em>Settings → Plan Reminders</em>.</li>
       <li><strong>App version:</strong> when the app contacts our server, we save whether you use iPhone or Android and when that was, and on iPhone also the app version, device model and system version, so we know which versions are still in use.</li>
+      <li><strong>App version on each phone:</strong> saved with the push token, so a reminder goes only to app versions that know it.</li>
+      <li><strong>Notifications allowed:</strong> whether this phone shows Callino's notifications (yes or no), so we know how many people our reminders can reach.</li>
     </ul>
+    <h3>Invites and free minutes</h3>
+    <p>If you open Invite a Friend, we create a code for your account. If you enter a friend's code, we save the code, your friend's internal user ID and the time. We also save when free minutes for an invite or for finishing setup were given, so they are given only once. After a refund we take back the free minutes that haven't been used. To stop guessing, we count the wrong codes entered on a day. We don't tell your friend your name or email address, or the other way around.</p>
+    <h3>Texting question (optional)</h3>
+    <p>Settings asks whether you would use texting and what for. If you answer, we save your choice, whether you had a paid plan and the time with your account. We use it only to decide whether to offer texting.</p>
     <h3>Support requests</h3>
     <p>When you contact support in the app, or when we write to you there, we process:</p>
     <ul>
@@ -90,6 +96,7 @@
       <li><strong>Your plan:</strong> your plan and when it renews or ends, your Callino number, and whether your account is suspended. We look this up while we work on your request.</li>
       <li><strong>Your device:</strong> app version, device model, system version and language. The app shows you these before you send your request.</li>
       <li><strong>Notifications (optional):</strong> your device's push token, so we can tell you when we answer or write to you. These notifications never contain what was written.</li>
+      <li><strong>Writing an answer:</strong> while you write in an existing request, the app tells our server that you are writing, so we can see it. It never sends what you are writing until you tap Send. The signal expires after a few seconds and is then deleted automatically, usually within a day.</li>
     </ul>
     <p>We use this only to answer you and solve the problem. Only people who handle support for Callino can read your requests. Please don't send us passwords or payment details.</p>
     <h3>Usage statistics (optional)</h3>
@@ -135,7 +142,8 @@
       <li><strong>Support requests:</strong> your requests, our answers and your screenshots are kept until you delete your account, or until you ask us to delete them earlier. Google's storage keeps a deleted screenshot recoverable for 7 more days, then it is gone for good.</li>
       <li><strong>Server logs</strong> (for errors and fraud prevention): kept for up to 30 days.</li>
       <li><strong>Usage statistics:</strong> kept by Google Analytics for 2 months, then deleted automatically.</li>
-      <li><strong>Purchase records:</strong> after account deletion we keep only an anonymous record of minute top-ups, so the same purchase can't be credited twice.</li>
+      <li><strong>Purchase records:</strong> after account deletion we keep an anonymous record of minute top-ups, so the same purchase can't be credited twice. To prevent abuse of free bonus minutes, we keep a one-way fingerprint of the store subscription, even after account deletion.</li>
+      <li><strong>Invites:</strong> your code is deleted with your account. If a friend entered it, the code and your internal user ID stay in their account until they delete it.</li>
       <li>Our telephony provider may keep call records for longer where telecommunications or tax law requires it.</li>
     </ul>
     <p>To delete your account, open <em>Settings → Delete Account</em> in the app. This releases your number and deletes your account, profile, call history, voicemail and support requests right away. If you can't access the app, email us and we will do it for you.</p>
