@@ -26,7 +26,7 @@
     <img class="hero-icon" src="/roto/icon.png" alt="Roto app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How Roto handles your data.</p>
-    <span class="chip">Policy version 1.3 · Effective December 8, 2026</span>
+    <span class="chip">Policy version 1.4 · Effective January 1, 2027</span>
   </section>
 
   <ul class="features highlights" data-stagger>
@@ -42,6 +42,7 @@
     <li><a href="#ai">AI processing</a></li>
     <li><a href="#permissions">Permissions</a></li>
     <li><a href="#purchases">Purchases</a></li>
+    <li><a href="#support">Support requests</a></li>
     <li><a href="#retention">How long we keep data</a></li>
     <li><a href="#rights">Your rights</a></li>
   </ul>
@@ -49,7 +50,7 @@
   <section class="doc-section reveal" id="responsible">
     <span class="index">1</span>
     <h2>Who is responsible</h2>
-    <p>Mehdi Bahreini Nejad<br>Email: <a href="mailto:mehsalbah@gmail.com">mehsalbah@gmail.com</a></p>
+    <p>Mehdi Bahreini Nejad<br>Email: <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a></p>
   </section>
 
   <section class="doc-section reveal" id="summary">
@@ -111,39 +112,59 @@
     <p>On Android, manage or cancel a subscription in Google Play under <em>Payments &amp; subscriptions → Subscriptions</em>. Google processes billing information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see <a href="https://support.google.com/googleplay/answer/7018481">Google Play subscription help</a>.</p>
   </section>
 
-  <section class="doc-section reveal" id="other">
+  <section class="doc-section reveal" id="support">
     <span class="index">8</span>
+    <h2>Support requests in the app</h2>
+    <p>In <em>Profile → Contact support</em> you can write to us in the app. Nothing is sent until you send a request. When you do, we receive:</p>
+    <ul>
+      <li>the topic you choose and the text you write, and later your replies;</li>
+      <li>a screenshot, only if you add one. The app makes a new copy of the image before sending it, so no location or camera data in the photo is sent;</li>
+      <li>an email address, only if you are not signed in and type one. It is optional; we use it only to answer your request;</li>
+      <li>facts that help us answer: app version and build number, operating system version, device model and the app’s language. The form shows all of them before you send;</li>
+      <li>your Roto user ID (the random guest ID, or your account’s), so your requests and our answers reach only you. If you are signed in with Apple or Google, we also see the email address of that login and your display name.</li>
+    </ul>
+    <p><strong>What support can look up:</strong> to help with a request, our support panel can show your plan and whether it is active, your credit balance, your last purchase (product, store, date, whether it was refunded), the status of your last five videos or images (when, which kind, whether it finished or failed, credits charged or refunded), the platform and app version, and since when you use Roto. Support never sees your prompts, photos or videos.</p>
+    <p><strong>While you write a reply:</strong> while you write in an open request, the app tells our support panel that you are typing. Only that signal is sent, never what you write; it ends by itself after a few seconds and is not saved. Your text is sent only when you tap Send.</p>
+    <p><strong>Notifications:</strong> if you allow notifications, the app registers this device with the support server so we can tell you when we answer. The notification only says that support replied, never what. Signing out or turning notifications off removes the registration.</p>
+    <p><strong>Protection against misuse:</strong> to make sure requests come from the real app, the app uses Firebase App Check (Apple DeviceCheck on iPhone and iPad, Google Play Integrity on Android). To limit spam, the support server counts new requests per network address and day. It stores only a one-way hash of the address with the app and the day, never the address itself, and deletes the count automatically after a few days.</p>
+    <p><strong>Where it is stored:</strong> support requests and our answers are stored with Google Firebase (Cloud Firestore and Cloud Storage) in the europe-west3 region (Frankfurt, Germany). Google acts as our processor.</p>
+    <p><strong>How long we keep it:</strong> until you delete your data. <em>Profile → Delete my data</em> also deletes all your support requests, our answers and your screenshots. There is no other automatic deletion. If you stay a guest and delete the app, your requests can no longer be opened; write to us by email with the request number shown in the app if you want them deleted.</p>
+    <p>Legal basis: Art. 6(1)(b) GDPR, to answer your request, and our legitimate interest in protecting the support service from misuse (Art. 6(1)(f) GDPR). You can always write to us by email instead, at <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a>.</p>
+  </section>
+
+  <section class="doc-section reveal" id="other">
+    <span class="index">9</span>
     <h2>Other services</h2>
     <p>Our server runs on Google Cloud Functions for Firebase in the EU (Belgium). Like any web service, Google processes technical data such as IP addresses and request logs to run and secure it. Roto contains no advertising, analytics, crash-reporting or tracking SDKs, and we do not sell your data. More information: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
   </section>
 
   <section class="doc-section reveal" id="retention">
-    <span class="index">9</span>
+    <span class="index">10</span>
     <h2>How long we keep data</h2>
-    <p>Videos, the photos used to make them and their prompts stay until you delete the video in your Library, which removes all three. Credit and purchase records are kept as long as your account exists and as required for tax and accounting. To delete your whole account, use <em>Delete my data</em> in the app’s Profile tab, or email us. If you signed in with Apple, deleting also revokes Roto’s access to your Apple login. The DeviceCheck trial mark and the hashed Android ID are not deleted, so a deleted account doesn’t bring back the free credits.</p>
+    <p>Videos, the photos used to make them and their prompts stay until you delete the video in your Library, which removes all three. Credit and purchase records are kept as long as your account exists and as required for tax and accounting. Support requests are kept until you delete your data (see Support requests). To delete your whole account, use <em>Delete my data</em> in the app’s Profile tab, or email us. If you signed in with Apple, deleting also revokes Roto’s access to your Apple login. The DeviceCheck trial mark and the hashed Android ID are not deleted, so a deleted account doesn’t bring back the free credits.</p>
   </section>
 
   <section class="doc-section reveal" id="children">
-    <span class="index">10</span>
+    <span class="index">11</span>
     <h2>Children</h2>
     <p>The app is not directed at children under 16.</p>
   </section>
 
   <section class="doc-section reveal" id="rights">
-    <span class="index">11</span>
+    <span class="index">12</span>
     <h2>Your rights</h2>
-    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time with effect for the future. Contact us at <a href="mailto:mehsalbah@gmail.com">mehsalbah@gmail.com</a>. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time with effect for the future. Contact us at <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a>. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
   </section>
 
   <section class="doc-section reveal" id="changes">
-    <span class="index">12</span>
+    <span class="index">13</span>
     <h2>Changes</h2>
-    <p>We update this policy when the app or its data practices change. The current policy is always at this URL. Version 1.3 explains the free trial check on Android and email sign-in. Version 1.1 adds the Android app and Google Play purchases. Version 1.0 was the first version, for iPhone and iPad.</p>
+    <p>We update this policy when the app or its data practices change. The current policy is always at this URL. Version 1.4 adds support requests in the app. Version 1.3 explains the free trial check on Android and email sign-in. Version 1.1 adds the Android app and Google Play purchases. Version 1.0 was the first version, for iPhone and iPad.</p>
   </section>
 </main>
 
 <footer>
-  <div class="footer-links"><a href="/roto/">Home</a><a href="mailto:mehsalbah@gmail.com">Contact</a><a href="https://mehsalstudio.com/">← Mehsal Studio</a><a href="https://mehsalstudio.com/imprint.html">Imprint</a></div>
+  <div class="footer-links"><a href="/roto/">Home</a><a href="mailto:support@mehsalstudio.com">Contact</a><a href="https://mehsalstudio.com/">← Mehsal Studio</a><a href="https://mehsalstudio.com/imprint.html">Imprint</a></div>
   © 2026 Mehdi Bahreini Nejad
 </footer>
 
