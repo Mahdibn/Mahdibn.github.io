@@ -26,13 +26,13 @@
     <img class="hero-icon" src="/mediashot/icon.png?v=1.3" alt="MediaShot app icon">
     <h1>Privacy Policy</h1>
     <p class="tagline">How MediaShot handles your data.</p>
-    <span class="chip">Policy version 2.4 · Effective December 23, 2026</span>
+    <span class="chip">Policy version 2.5 · Effective January 2, 2027</span>
     <p><a href="/mediashot/versions/">Previous versions and change history</a></p>
   </section>
 
   <ul class="features highlights" data-stagger>
     <li class="card reveal"><span class="emoji" aria-hidden="true">🔒</span><strong>Files never leave your device</strong><span class="text">Every conversion, edit and caption happens on your iPhone, iPad, Mac or Android device.</span></li>
-    <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No account</strong><span class="text">You never sign up or log in.</span></li>
+    <li class="card reveal"><span class="emoji" aria-hidden="true">👤</span><strong>No account</strong><span class="text">You never sign up or log in, also not to contact support.</span></li>
     <li class="card reveal"><span class="emoji" aria-hidden="true">📣</span><strong>Ads or Premium</strong><span class="text">Google AdMob supports the free app on iPhone, iPad and Android, and Premium removes the ads. The Mac app has no ads.</span></li>
   </ul>
 
@@ -42,6 +42,7 @@
     <li><a href="#permissions">Permissions</a></li>
     <li><a href="#ads">Advertising</a></li>
     <li><a href="#tracking">Statistics &amp; crashes</a></li>
+    <li><a href="#support">Support requests</a></li>
     <li><a href="#mac">Mac</a></li>
     <li><a href="#purchases">Premium &amp; purchases</a></li>
     <li><a href="#rights">Your rights</a></li>
@@ -50,13 +51,13 @@
   <section class="doc-section reveal" id="responsible">
     <span class="index">1</span>
     <h2>Who is responsible</h2>
-    <p>Mehdi Bahreini Nejad<br>Email: <a href="mailto:mehsalbah@gmail.com">mehsalbah@gmail.com</a></p>
+    <p>Mehdi Bahreini Nejad (Mehsal Studio)<br>Email: <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a></p>
   </section>
 
   <section class="doc-section reveal" id="summary">
     <span class="index">2</span>
     <h2>Summary</h2>
-    <p>MediaShot edits, converts and compresses videos, audio and images on iPhone, iPad, Mac and Android. You do not need an account. All processing happens on your device: the files you open, the text, captions, music and voiceovers you add, and the results you create are not uploaded by MediaShot. If you choose to save or share a result, the destination you choose may upload it. On iPhone, iPad and Android, the free app shows ads from Google AdMob and uses Google Firebase for usage statistics and crash reports; optional MediaShot Premium removes the ads and unlocks premium features. The Mac app has no ads and contains no analytics, crash-reporting or advertising services. Advertising, usage statistics, crash reporting and purchases involve the online services described below; local media processing does not upload your files.</p>
+    <p>MediaShot edits, converts and compresses videos, audio and images on iPhone, iPad, Mac and Android. You do not need an account. All processing happens on your device: the files you open, the text, captions, music and voiceovers you add, and the results you create are not uploaded by MediaShot. If you choose to save or share a result, the destination you choose may upload it. On iPhone, iPad and Android, the free app shows ads from Google AdMob and uses Google Firebase for usage statistics and crash reports; optional MediaShot Premium removes the ads and unlocks premium features. The Mac app has no ads and contains no analytics, crash-reporting or advertising services. If you write to us with Contact Support on iPhone, iPad or Android, we receive what you write and a few facts about the app and device, as described under Support requests. Advertising, usage statistics, crash reporting, purchases and support requests involve the online services described below; local media processing does not upload your files.</p>
   </section>
 
   <section class="doc-section reveal" id="files">
@@ -122,10 +123,28 @@
     <p>We do not sell your data. The app uses Google AdMob and Firebase on iPhone, iPad and Android, and Premium purchases are handled through Apple’s App Store on iPhone, iPad and Mac or Google Play on Android as described below. The open-source FFmpeg library the app uses to read and write more file formats runs entirely on your device and sends nothing anywhere.</p>
   </section>
 
-  <section class="doc-section reveal" id="mac">
+  <section class="doc-section reveal" id="support">
     <span class="index">7</span>
+    <h2>Support requests in the app</h2>
+    <p>On iPhone, iPad and Android, <em>About → Contact Support</em> lets you write to us in the app (MediaShot 2.1 and later). Nothing is sent, and the app signs in nowhere, until you send your first request. When you do, we receive:</p>
+    <ul>
+      <li>the topic you choose and the text you write, and later your replies. You cannot attach photos, videos or projects, and the app never sends your media;</li>
+      <li>an email address, only if you type one. It is optional; we use it only to answer your request;</li>
+      <li>facts that help us answer: app version and build number, operating system version and device model. The form shows all of them before you send;</li>
+      <li>a random guest ID. MediaShot has no accounts: with your first request the app signs in anonymously with Google Firebase Authentication, so your requests and our answers reach only the app on this device.</li>
+    </ul>
+    <p><strong>While you write a reply:</strong> while you write in an open request, the app tells our support panel that you are typing. Only that signal is sent, never what you write; it ends by itself after a few seconds and is not saved. Your text is sent only when you tap Send.</p>
+    <p><strong>Answers:</strong> our answer appears in the request, and a red dot on the settings button shows that there is a new one. The app asks the support server for new answers only after you have sent a request, while the app is open. MediaShot sends no notifications about answers.</p>
+    <p><strong>Protection against misuse:</strong> to make sure requests come from the real app, the app uses Firebase App Check (Apple App Attest on iPhone and iPad, Google Play Integrity on Android), only when you use Contact Support. To limit spam, the support server counts new requests per network address and day. It stores only a one-way hash of the address with the app and the day, never the address itself, and deletes the count automatically after a few days.</p>
+    <p><strong>Where it is stored:</strong> support requests and our answers are stored with Google Firebase (Cloud Firestore) in the europe-west3 region (Frankfurt, Germany), and our support server runs on Google Cloud Functions for Firebase in the same region. Like any web service, Google processes technical data such as IP addresses and request logs to run and secure it. Google acts as our processor.</p>
+    <p><strong>How long we keep it:</strong> until you delete it. <em>Contact Support → Delete My Support Data</em> deletes all your requests and our answers from the support server, and the guest ID. There is no other automatic deletion. If you delete the app without doing this, your requests can no longer be opened in it; write to us by email with the request number shown in the app if you want them deleted.</p>
+    <p>Legal basis: Art. 6(1)(b) GDPR, to answer your request, and our legitimate interest in protecting the support service from misuse (Art. 6(1)(f) GDPR). You can always write to us by email instead, at <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a>; we then receive your email address and what you write, use them only to answer you, and delete the emails when they are no longer needed. The Mac app has no in-app support requests (see below).</p>
+  </section>
+
+  <section class="doc-section reveal" id="mac">
+    <span class="index">8</span>
     <h2>MediaShot for Mac</h2>
-    <p>The Mac app is a sandboxed app from the Mac App Store. It has no ads and contains no Google AdMob, Google User Messaging Platform or Firebase software, so it collects no usage statistics, crash reports or advertising data for us or for Google. MediaShot itself contacts no server other than Apple’s App Store purchase services. Editing, conversion and caption recognition run on your Mac, and the app can only reach the files you choose or drop into it, plus the microphone and your photo library when you use the features described under Permissions. Crash reports you choose to share with Apple through macOS are handled by Apple, not by us.</p>
+    <p>The Mac app is a sandboxed app from the Mac App Store. It has no ads and contains no Google AdMob, Google User Messaging Platform or Firebase software, so it collects no usage statistics, crash reports or advertising data for us or for Google. MediaShot itself contacts no server other than Apple’s App Store purchase services. It has no in-app support requests: <em>About → Email Support</em> opens your own mail app with our address, and nothing is sent unless you send that email. Editing, conversion and caption recognition run on your Mac, and the app can only reach the files you choose or drop into it, plus the microphone and your photo library when you use the features described under Permissions. Crash reports you choose to share with Apple through macOS are handled by Apple, not by us.</p>
   </section>
 
   <section class="doc-section version-entry reveal" id="purchases">
@@ -137,28 +156,28 @@
   </section>
 
   <section class="doc-section reveal" id="children">
-    <span class="index">8</span>
+    <span class="index">9</span>
     <h2>Children</h2>
     <p>The app is not directed at children under 16.</p>
   </section>
 
   <section class="doc-section reveal" id="rights">
-    <span class="index">9</span>
+    <span class="index">10</span>
     <h2>Your rights</h2>
-    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw your consent at any time with effect for the future. Because we do not store personal data ourselves, please direct requests concerning advertising and Firebase data to Google as well. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw your consent at any time with effect for the future. Apart from support requests, which you can delete yourself in the app (see Support requests), we do not store personal data ourselves, so please direct requests concerning advertising and Firebase data to Google as well. Write to us at <a href="mailto:support@mehsalstudio.com">support@mehsalstudio.com</a>. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
   </section>
 
   <section class="doc-section reveal" id="changes">
-    <span class="index">10</span>
+    <span class="index">11</span>
     <h2>Changes</h2>
-    <p>We update this policy when the app or its data practices change. Version 2.4 covers MediaShot 2.0 on Android: Android now keeps projects, with copies of their media and voiceovers, in the app’s private storage; Save to Gallery puts results in a MediaShot folder in Movies, Pictures or Music; and the home-screen native ad can also appear on Android. The permissions, advertising, Firebase and purchase practices are otherwise unchanged. Version 2.3 covers MediaShot 2.0 on iPhone and iPad and the new Mac app: it adds the Mac app, which has no ads and no Firebase; describes when ads appear (full-screen ads only after a finished export or batch, rewarded ads by choice, and a native ad card on the iPhone and iPad home screen); adds the Lifetime purchase; adds the microphone (voiceovers), on-device speech recognition (captions), add-only access for Save to Photos and saved projects; and explains that on iPhone and iPad Firebase Analytics can use the advertising identifier when you allow tracking. Version 2.2 did not change data practices; it added the app versions to the home page and noted that on iPhone and iPad a feature offered for a rewarded ad unlocks anyway when no ad is available. Version 2.1 corrected the platform coverage and added Google Play purchase and subscription management information. Version 2.0 added subscription, advertising and iOS Firebase disclosures and clarified user-directed sharing. The current policy remains at this URL. <a href="/mediashot/versions/">Version history</a> preserves dated copies of this policy and the home page, including version 1.0 from November 22, 2026. Documentation version numbers are independent of app versions.</p>
+    <p>We update this policy when the app or its data practices change. Version 2.5 adds Contact Support in MediaShot 2.1 on iPhone, iPad and Android: what a support request sends, the anonymous guest ID, App Check, where requests are stored, how long, and how to delete them; the Mac app has no in-app support requests. It also names Mehsal Studio and our new address, support@mehsalstudio.com. Version 2.4 covers MediaShot 2.0 on Android: Android now keeps projects, with copies of their media and voiceovers, in the app’s private storage; Save to Gallery puts results in a MediaShot folder in Movies, Pictures or Music; and the home-screen native ad can also appear on Android. The permissions, advertising, Firebase and purchase practices are otherwise unchanged. Version 2.3 covers MediaShot 2.0 on iPhone and iPad and the new Mac app: it adds the Mac app, which has no ads and no Firebase; describes when ads appear (full-screen ads only after a finished export or batch, rewarded ads by choice, and a native ad card on the iPhone and iPad home screen); adds the Lifetime purchase; adds the microphone (voiceovers), on-device speech recognition (captions), add-only access for Save to Photos and saved projects; and explains that on iPhone and iPad Firebase Analytics can use the advertising identifier when you allow tracking. Version 2.2 did not change data practices; it added the app versions to the home page and noted that on iPhone and iPad a feature offered for a rewarded ad unlocks anyway when no ad is available. Version 2.1 corrected the platform coverage and added Google Play purchase and subscription management information. Version 2.0 added subscription, advertising and iOS Firebase disclosures and clarified user-directed sharing. The current policy remains at this URL. <a href="/mediashot/versions/">Version history</a> preserves dated copies of this policy and the home page, including version 1.0 from November 22, 2026. Documentation version numbers are independent of app versions.</p>
     <!-- ANDROID 2.0 (not released yet): when Android 2.0 ships, add the native home-screen ad on Android (see Advertising) and note it here as version 2.4. Everything else in this policy already matches Android 1.3 and the planned Android 2.0. -->
   </section>
 </main>
 
 <footer>
-  <div class="footer-links"><a href="/mediashot/">Home</a><a href="mailto:mehsalbah@gmail.com">Contact</a><a href="/mediashot/versions/">Version history</a><a href="https://mehsalstudio.com/">← Mehsal Studio</a><a href="https://mehsalstudio.com/imprint.html">Imprint</a></div>
-  © 2026 Mehdi Bahreini Nejad
+  <div class="footer-links"><a href="/mediashot/">Home</a><a href="mailto:support@mehsalstudio.com">Contact</a><a href="/mediashot/versions/">Version history</a><a href="https://mehsalstudio.com/">← Mehsal Studio</a><a href="https://mehsalstudio.com/imprint.html">Imprint</a></div>
+  © 2026 Mehsal Studio
 </footer>
 
 </body>

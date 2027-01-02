@@ -1,0 +1,13 @@
+{
+  "version": "2.5",
+  "date": "2027-01-02",
+  "summary": "Adds Contact Support in MediaShot 2.1 on iPhone, iPad and Android: what a support request sends, the anonymous guest ID, App Check, where requests are stored, how long, and how to delete them; the Mac app has no in-app support requests. Names Mehsal Studio and support@mehsalstudio.com.",
+  "source_commit_before_snapshot": "8df24cdb64760610c5b01a02c9744d537b0b0257",
+  "source_sha256": {
+    "index.html": "b26a1ccc279359b2a33b6256b3cb595239644638d35139609fc61a6d43412c8e",
+    "privacy.html": "2fedf6222b33c6f125a9f5d93231bd4dbcc9363ff2e12ade9a245a79a7c7ec4c",
+    "style.css": "dd69cc4fbdba611912556eee53b52e91abafddf4fe0ac42211c5ab0881283b49",
+    "site.js": "a40c59460c15d732e942f42ff97db6a1b28ed17e5dcee5c1876c9089e795c35d",
+    "icon.png": "cc52ddfc061779065a93b7c47d3738573b591bcffa2efedbf89c80cc243b11c0"
+  }
+}
